@@ -1,0 +1,249 @@
+[gd_scene load_steps=3 format=3 uid="uid://wcbb2ljb1kd1"]
+
+[ext_resource type="Texture2D" uid="uid://dlaptkynrlvip" path="res://police.png" id="1_nv6qj"]
+[ext_resource type="Script" uid="uid://bw75yw2mt04n0" path="res://Scenes/police_station.gd" id="2_nv6qj"]
+
+[node name="scene 5" type="Node2D"]
+
+[node name="police station" type="Sprite2D" parent="."]
+position = Vector2(573, 324)
+scale = Vector2(1.6151961, 1.3768657)
+texture = ExtResource("1_nv6qj")
+script = ExtResource("2_nv6qj")
+
+[node name="DialogueBox" type="ColorRect" parent="police station"]
+visible = false
+offset_left = -361.79822
+offset_top = -233.13823
+offset_right = 192.55219
+offset_bottom = -189.78612
+scale = Vector2(1.3, 1.3)
+color = Color(0.29411766, 0.29411766, 0.29411766, 1)
+
+[node name="TextBox" type="Label" parent="police station"]
+visible = false
+offset_left = -341.75418
+offset_top = -228.78049
+offset_right = 156.24582
+offset_bottom = -205.78049
+scale = Vector2(0.8, 0.8)
+text = "You have arrived at the police station. What are you going to do?"
+
+[node name="knife" type="Button" parent="police station"]
+visible = false
+offset_left = -329.372
+offset_top = -198.276
+offset_right = -218.37201
+offset_bottom = -167.276
+scale = Vector2(0.5, 0.5)
+text = "Analyze Knife"
+
+[node name="shoe" type="Button" parent="police station"]
+visible = false
+offset_left = -248.38544
+offset_top = -198.27643
+offset_right = -138.38544
+offset_bottom = -167.27643
+scale = Vector2(0.5, 0.5)
+text = "Analyze Shoe
+"
+
+[node name="dogTag" type="Button" parent="police station"]
+visible = false
+offset_left = -167.10004
+offset_top = -198.276
+offset_right = -33.100037
+offset_bottom = -167.276
+scale = Vector2(0.5, 0.5)
+text = "Analyze Dog Tag"
+
+[node name="letters" type="Button" parent="police station"]
+visible = false
+offset_left = 33.99698
+offset_top = -198.276
+offset_right = 286.99698
+offset_bottom = -167.276
+scale = Vector2(0.5, 0.5)
+text = "Analyze letters found in kitchen"
+
+[node name="files" type="Button" parent="police station"]
+visible = false
+offset_left = -71.575134
+offset_top = -198.276
+offset_right = 82.424866
+offset_bottom = -167.276
+scale = Vector2(0.5, 0.5)
+text = "Check suspect files"
+
+[node name="OptionsDialogueBox" type="ColorRect" parent="police station"]
+visible = false
+offset_left = -134.5
+offset_top = -84.0
+offset_right = -54.5
+offset_bottom = -34.0
+scale = Vector2(3, 3)
+color = Color(0.29411766, 0.29411766, 0.29411766, 0.8392157)
+
+[node name="OptionsTextBox" type="Label" parent="police station"]
+visible = false
+offset_left = -134.5
+offset_top = -81.0
+offset_right = 265.5
+offset_bottom = 169.0
+scale = Vector2(0.6, 0.6)
+autowrap_mode = 2
+
+[node name="sixChg" type="Button" parent="police station"]
+visible = false
+offset_left = -116.5
+offset_top = -21.0
+offset_right = -98.5
+offset_bottom = 10.0
+scale = Vector2(0.5, 0.5)
+text = "Shift 6"
+
+[node name="twelveChg" type="Button" parent="police station"]
+visible = false
+offset_left = -76.5
+offset_top = -21.0
+offset_right = -10.5
+offset_bottom = 10.0
+scale = Vector2(0.5, 0.5)
+text = "Shift 12"
+
+[node name="nineteenChg" type="Button" parent="police station"]
+visible = false
+offset_left = -31.5
+offset_top = -21.0
+offset_right = 34.5
+offset_bottom = 10.0
+scale = Vector2(0.5, 0.5)
+text = "Shift 19"
+
+[node name="lettersChg" type="Label" parent="police station"]
+visible = false
+offset_left = -117.0
+offset_top = -72.5
+offset_right = -77.0
+offset_bottom = -49.5
+text = "IY ->"
+
+[node name="exit" type="Button" parent="police station"]
+visible = false
+offset_left = 56.0
+offset_top = 45.5
+offset_right = 148.0
+offset_bottom = 76.5
+scale = Vector2(0.5, 0.5)
+text = "Exit Cipher"
+
+[node name="leave" type="Button" parent="police station"]
+visible = false
+offset_left = 193.18988
+offset_top = -198.276
+offset_right = 305.18988
+offset_bottom = -167.276
+scale = Vector2(0.5, 0.5)
+pivot_offset = Vector2(0.5, 0)
+text = "Leave station"
+
+[node name="house" type="Button" parent="police station"]
+visible = false
+offset_left = -59.999996
+offset_top = -55.499996
+offset_right = 71.0
+offset_bottom = -24.499996
+scale = Vector2(0.7, 0.7)
+text = "Go to the house"
+
+[node name="yard" type="Button" parent="police station"]
+visible = false
+offset_left = -69.5
+offset_right = 92.5
+offset_bottom = 31.0
+scale = Vector2(0.7, 0.7)
+text = "Go to the front yard"
+
+[node name="Paul" type="Label" parent="police station"]
+visible = false
+offset_left = -131.5
+offset_top = -55.0
+offset_right = 2.5
+offset_bottom = 72.0
+scale = Vector2(0.5, 0.5)
+text = "Paul Ford
+Male
+Age: 39
+Victim's Husband
+"
+
+[node name="Chris" type="Label" parent="police station"]
+visible = false
+offset_left = -49.0
+offset_top = -55.0
+offset_right = 88.0
+offset_bottom = 72.0
+scale = Vector2(0.5, 0.5)
+text = "Chris Smith
+Male
+Age: 35
+Victim's Neighbor
+"
+
+[node name="Walter" type="Label" parent="police station"]
+visible = false
+offset_left = 37.5
+offset_top = -55.0
+offset_right = 174.5
+offset_bottom = 72.0
+scale = Vector2(0.5, 0.5)
+text = "Walter McLean
+Male
+Age: 99
+Dog Walker
+"
+
+[node name="arrestPaul" type="Button" parent="police station"]
+visible = false
+offset_left = -116.0
+offset_top = -1.0
+offset_right = -60.0
+offset_bottom = 30.0
+scale = Vector2(0.5, 0.5)
+text = "Arrest"
+
+[node name="arrestChris" type="Button" parent="police station"]
+visible = false
+offset_left = -32.5
+offset_top = -1.0
+offset_right = 23.5
+offset_bottom = 30.0
+scale = Vector2(0.5, 0.5)
+text = "Arrest"
+
+[node name="arrestWalter" type="Button" parent="police station"]
+visible = false
+offset_left = 54.0
+offset_top = -1.0
+offset_right = 110.0
+offset_bottom = 30.0
+scale = Vector2(0.5, 0.5)
+text = "Arrest"
+
+[node name="next" type="Button" parent="police station"]
+visible = false
+offset_left = -56.0
+offset_top = 14.5
+offset_right = 68.0
+offset_bottom = 45.5
+scale = Vector2(0.5, 0.5)
+text = "Find the Victim"
+
+[node name="restart" type="Button" parent="police station"]
+visible = false
+offset_left = -56.0
+offset_top = 14.5
+offset_right = 68.0
+offset_bottom = 45.5
+scale = Vector2(0.5, 0.5)
+text = "Restart"

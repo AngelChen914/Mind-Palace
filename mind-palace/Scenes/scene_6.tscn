@@ -1,0 +1,99 @@
+[gd_scene load_steps=5 format=3 uid="uid://wj572cjaffuf"]
+
+[ext_resource type="Script" uid="uid://dsqqnldhydbet" path="res://Scenes/findingKid.gd" id="1_bqdrx"]
+[ext_resource type="Texture2D" uid="uid://c2hies4dh1xq7" path="res://key.png" id="2_ssnxq"]
+[ext_resource type="Texture2D" uid="uid://6dusssqsp8nh" path="res://inside.png" id="2_xyw20"]
+[ext_resource type="Script" uid="uid://2bwhwn8nrunn" path="res://Scenes/mingame.gd" id="4_xyw20"]
+
+[node name="scene 6" type="Node2D"]
+script = ExtResource("1_bqdrx")
+
+[node name="neighbor\'s house" type="Sprite2D" parent="."]
+position = Vector2(578, 277)
+scale = Vector2(1.6100279, 1.4252874)
+texture = ExtResource("2_xyw20")
+
+[node name="key" type="Sprite2D" parent="."]
+position = Vector2(251, 531)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("2_ssnxq")
+
+[node name="DialogueBox" type="ColorRect" parent="."]
+offset_left = -16.0
+offset_top = -35.0
+offset_right = 894.0
+offset_bottom = 65.76924
+scale = Vector2(1.3, 1.3)
+color = Color(0.29411766, 0.29411766, 0.29411766, 1)
+
+[node name="TextBox" type="Label" parent="."]
+offset_left = 13.9999695
+offset_top = 13.999985
+offset_right = 511.99997
+offset_bottom = 36.999985
+text = "You arrive at Chris Smith's house. You hear a child's voice through the door on the right."
+
+[node name="doorButton" type="TextureButton" parent="."]
+offset_left = 943.0
+offset_top = 94.0
+offset_right = 1115.0
+offset_bottom = 572.0
+
+[node name="startMiniGame" type="Button" parent="."]
+visible = false
+offset_left = 83.0
+offset_top = 51.0
+offset_right = 242.0
+offset_bottom = 94.750015
+scale = Vector2(0.8, 0.8)
+text = "Break open door"
+
+[node name="game" type="Node2D" parent="startMiniGame"]
+script = ExtResource("4_xyw20")
+
+[node name="backgroundbar" type="ColorRect" parent="startMiniGame/game"]
+visible = false
+offset_left = 209.99998
+offset_top = 311.24997
+offset_right = 941.24994
+offset_bottom = 389.99997
+color = Color(0.1949518, 0.12024439, 0.08405613, 1)
+
+[node name="bar" type="ColorRect" parent="startMiniGame/game"]
+visible = false
+offset_left = 220.0
+offset_top = 318.75
+offset_right = 928.7499
+offset_bottom = 381.25
+color = Color(0.39215687, 0.2627451, 0.19607843, 1)
+
+[node name="target" type="ColorRect" parent="startMiniGame/game"]
+visible = false
+offset_left = 344.99997
+offset_top = 318.75
+offset_right = 393.75
+offset_bottom = 381.25
+color = Color(0.62352943, 0.4117647, 0.3019608, 1)
+
+[node name="pointer" type="ColorRect" parent="startMiniGame/game"]
+visible = false
+offset_left = 225.00003
+offset_top = 318.75
+offset_right = 238.75
+offset_bottom = 381.25
+color = Color(0, 0, 0, 1)
+
+[node name="searchMore" type="Button" parent="."]
+visible = false
+offset_left = 310.0
+offset_top = 51.0
+offset_right = 469.0
+offset_bottom = 94.75
+scale = Vector2(0.8, 0.8)
+text = "Search for the key"
+
+[node name="keyButton" type="TextureButton" parent="."]
+offset_left = 237.0
+offset_top = 521.0
+offset_right = 261.0
+offset_bottom = 542.0

@@ -1,0 +1,120 @@
+[gd_scene load_steps=7 format=3 uid="uid://ctrgka33fxpmf"]
+
+[ext_resource type="Texture2D" uid="uid://c8h053fipued8" path="res://night.png" id="1_0adj8"]
+[ext_resource type="Texture2D" uid="uid://m34273eddjj3" path="res://fence.png" id="2_o3vvr"]
+[ext_resource type="Texture2D" uid="uid://cbtel7xvqvwrp" path="res://officer.png" id="4_0adj8"]
+[ext_resource type="Texture2D" uid="uid://c7llskauynaw2" path="res://da.png" id="5_0adj8"]
+[ext_resource type="Script" uid="uid://ds44xmrpns8uo" path="res://Scenes/cop.gd" id="6_0adj8"]
+[ext_resource type="Texture2D" uid="uid://fbccpa31gspv" path="res://neighbor retro.png" id="6_icjg7"]
+
+[node name="scene 2" type="CharacterBody2D"]
+position = Vector2(8, 12)
+
+[node name="fence" type="Sprite2D" parent="."]
+position = Vector2(565, 360.00003)
+scale = Vector2(2.3, 2.3)
+texture = ExtResource("2_o3vvr")
+script = ExtResource("6_0adj8")
+
+[node name="sky" type="Sprite2D" parent="fence"]
+position = Vector2(6.9021835, -46.38588)
+scale = Vector2(0.69485474, 0.6770792)
+texture = ExtResource("1_0adj8")
+
+[node name="cop" type="Sprite2D" parent="fence"]
+position = Vector2(188.26086, -18.695663)
+scale = Vector2(0.27151364, 0.26439482)
+texture = ExtResource("4_0adj8")
+
+[node name="dad" type="Sprite2D" parent="fence"]
+visible = false
+position = Vector2(-180, -11.739139)
+scale = Vector2(0.26407567, 0.26649848)
+texture = ExtResource("5_0adj8")
+
+[node name="neighbor" type="Sprite2D" parent="fence"]
+visible = false
+position = Vector2(3.2608652, -21.304365)
+scale = Vector2(0.315726, 0.31453964)
+texture = ExtResource("6_icjg7")
+
+[node name="DialogueBox" type="ColorRect" parent="fence"]
+offset_left = -259.13043
+offset_top = 47.39129
+offset_right = 340.86957
+offset_bottom = 147.3913
+color = Color(0.29411766, 0.29411766, 0.29411766, 1)
+
+[node name="TextBox" type="Label" parent="fence"]
+visible = false
+offset_left = -248.69568
+offset_top = 49.999992
+offset_right = 612.3043
+offset_bottom = 140.0
+scale = Vector2(0.58, 0.58)
+text = "Glad to see you detective. The neighbor called us around 6 pm, saying they found the victim's mother deceased 
+in her kitchen. We suspect she has been murdered and we still do not know the whereabouts of her son."
+autowrap_mode = 2
+
+[node name="DadConvo" type="Button" parent="fence"]
+visible = false
+offset_left = -248.26088
+offset_top = 97.826065
+offset_right = -61.26088
+offset_bottom = 128.82607
+scale = Vector2(0.6, 0.6)
+text = "Talk to the victim's dad"
+
+[node name="NeighborConvo" type="Button" parent="fence"]
+visible = false
+offset_left = -78.69568
+offset_top = 97.39128
+offset_right = 148.30432
+offset_bottom = 128.39128
+scale = Vector2(0.6, 0.6)
+text = "Talk to the victim's neighbor"
+
+[node name="ExploreOption" type="Button" parent="fence"]
+visible = false
+offset_left = 121.30434
+offset_top = 97.39128
+offset_right = 288.30432
+offset_bottom = 128.39128
+scale = Vector2(0.6, 0.6)
+text = "Explore on your own"
+
+[node name="ExploreYard" type="Button" parent="fence"]
+visible = false
+offset_left = -222.17392
+offset_top = 86.086945
+offset_right = -44.17392
+offset_bottom = 117.086945
+scale = Vector2(0.6, 0.6)
+text = "Explore the front yard"
+
+[node name="ExploreHouse" type="Button" parent="fence"]
+visible = false
+offset_left = 16.956522
+offset_top = 85.217384
+offset_right = 214.95653
+offset_bottom = 116.217384
+scale = Vector2(0.6, 0.6)
+text = "Explore inside the house"
+
+[node name="CopConvoLeft" type="Button" parent="fence"]
+visible = false
+offset_left = -243.47827
+offset_top = 97.82608
+offset_right = -121.47827
+offset_bottom = 128.82608
+scale = Vector2(0.6, 0.6)
+text = "Talk to the cop"
+
+[node name="CopConvoMiddle" type="Button" parent="fence"]
+visible = false
+offset_left = -46.08696
+offset_top = 96.52173
+offset_right = 75.91304
+offset_bottom = 127.52173
+scale = Vector2(0.6, 0.6)
+text = "Talk to the cop"

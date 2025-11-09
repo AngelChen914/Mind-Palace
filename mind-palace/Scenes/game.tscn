@@ -1,0 +1,4 @@
+[gd_scene format=3 uid="uid://c5s381npmlxw"]
+
+[node name="Game" type="Node2D"]
+position = Vector2(5, 9)

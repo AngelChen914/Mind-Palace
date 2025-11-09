@@ -1,0 +1,98 @@
+[gd_scene load_steps=6 format=3 uid="uid://0jntlgw133et"]
+
+[ext_resource type="Texture2D" uid="uid://bmxtujuw6xdnj" path="res://retro kitchen.png" id="1_yi6hj"]
+[ext_resource type="Texture2D" uid="uid://c2ah3mtoiuyqa" path="res://crime scene.png" id="2_50ten"]
+[ext_resource type="Script" uid="uid://bgneebbshd5ty" path="res://Scenes/kitchen.gd" id="2_yi6hj"]
+[ext_resource type="Texture2D" uid="uid://djg13r4ok6l83" path="res://empty knife holder.png" id="3_qp5c7"]
+[ext_resource type="Texture2D" uid="uid://co2i7wn3y83ac" path="res://Initials.png" id="4_x2jr6"]
+
+[node name="scene 3" type="Node2D"]
+
+[node name="kitchen" type="Sprite2D" parent="."]
+position = Vector2(579.3999, 323)
+scale = Vector2(1.6416314, 1.2519685)
+texture = ExtResource("1_yi6hj")
+script = ExtResource("2_yi6hj")
+
+[node name="body" type="Sprite2D" parent="kitchen"]
+position = Vector2(-37.401764, 251.60376)
+scale = Vector2(0.5688964, 0.41658148)
+skew = 0.93200576
+texture = ExtResource("2_50ten")
+
+[node name="knife" type="Sprite2D" parent="kitchen"]
+position = Vector2(63.42739, 1.9225574)
+scale = Vector2(0.115679376, 0.15525314)
+texture = ExtResource("3_qp5c7")
+
+[node name="Six" type="Label" parent="kitchen"]
+offset_left = -299.24127
+offset_top = -69.49057
+offset_right = -286.97284
+offset_bottom = -20.49057
+scale = Vector2(1.5, 1.5)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "6
+"
+
+[node name="initials" type="Sprite2D" parent="kitchen"]
+position = Vector2(40.569473, 185.30817)
+scale = Vector2(0.053639617, 0.060684673)
+texture = ExtResource("4_x2jr6")
+
+[node name="DialogueBox" type="ColorRect" parent="kitchen"]
+offset_left = -425.43042
+offset_top = -271.57233
+offset_right = -147.65796
+offset_bottom = -240.42139
+scale = Vector2(3, 3)
+color = Color(0.29411766, 0.29411766, 0.29411766, 1)
+
+[node name="TextBox" type="Label" parent="kitchen"]
+offset_left = -343.80432
+offset_top = -252.40248
+offset_right = 558.5502
+offset_bottom = -214.0629
+scale = Vector2(0.75, 0.75)
+text = "You have entered the kitchen. Search for and click on clues that will help you solve the murder and kidnapping."
+autowrap_mode = 2
+
+[node name="ChangeLocation" type="Button" parent="kitchen"]
+offset_left = -313.3468
+offset_top = -214.86162
+offset_right = -160.3468
+offset_bottom = -183.86162
+scale = Vector2(0.75, 0.75)
+text = "Move to front yard"
+
+[node name="ChangeLocation2" type="Button" parent="kitchen"]
+offset_left = -138.98561
+offset_top = -214.06299
+offset_right = 40.01439
+offset_bottom = -183.06299
+scale = Vector2(0.75, 0.75)
+text = "Move to police station"
+
+[node name="knifebutton" type="TextureButton" parent="kitchen"]
+offset_left = 32.041363
+offset_top = -25.559738
+offset_right = 96.00212
+offset_bottom = 28.144669
+
+[node name="bodybutton" type="TextureButton" parent="kitchen"]
+offset_left = -181.16116
+offset_top = 208.47166
+offset_right = 114.99689
+offset_bottom = 305.11945
+
+[node name="initialsbutton" type="TextureButton" parent="kitchen"]
+offset_left = 12.548523
+offset_top = 147.76727
+offset_right = 58.843994
+offset_bottom = 197.28934
+
+[node name="sixbutton" type="TextureButton" parent="kitchen"]
+offset_left = -302.9912
+offset_top = -64.490555
+offset_right = -272.9912
+offset_bottom = -34.490555

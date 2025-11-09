@@ -1,0 +1,85 @@
+[gd_scene load_steps=7 format=3 uid="uid://dqtgg8rhxle5o"]
+
+[ext_resource type="Texture2D" uid="uid://8oh273jwmyu2" path="res://yard.png" id="1_utpcy"]
+[ext_resource type="Script" uid="uid://bwovh2mdoowrn" path="res://Scenes/frontyard.gd" id="2_t03s8"]
+[ext_resource type="Texture2D" uid="uid://cixtan4nj8hks" path="res://shoe.png" id="2_vdp21"]
+[ext_resource type="Texture2D" uid="uid://dwi4xgeejavoc" path="res://trash.png" id="3_cckd5"]
+[ext_resource type="Texture2D" uid="uid://b2fehg6reom3r" path="res://tag.png" id="4_qvpdf"]
+[ext_resource type="Script" path="res://Scenes/scene1.gd" id="6_utpcy"]
+
+[node name="scene 4" type="Node2D"]
+
+[node name="frontyard" type="Sprite2D" parent="."]
+position = Vector2(585, 291.00003)
+scale = Vector2(1.6013697, 1.3696859)
+texture = ExtResource("1_utpcy")
+script = ExtResource("2_t03s8")
+
+[node name="tag" type="Sprite2D" parent="frontyard"]
+position = Vector2(-292.24982, 251.15245)
+scale = Vector2(-0.03566474, 0.037177384)
+texture = ExtResource("4_qvpdf")
+
+[node name="shoe" type="Sprite2D" parent="frontyard"]
+position = Vector2(198.05692, 227.11441)
+scale = Vector2(0.013712698, 0.017520498)
+skew = 0.019198537
+texture = ExtResource("2_vdp21")
+
+[node name="trash" type="Sprite2D" parent="frontyard"]
+position = Vector2(-103.03678, 213.18755)
+scale = Vector2(0.19636504, 0.23133291)
+texture = ExtResource("3_cckd5")
+
+[node name="tagButton" type="TextureButton" parent="frontyard"]
+offset_left = -305.3636
+offset_top = 231.43991
+offset_right = -235.27667
+offset_bottom = 325.8967
+scale = Vector2(0.4, 0.4)
+
+[node name="shoeButton" type="TextureButton" parent="frontyard"]
+offset_left = 182.3439
+offset_top = 208.80699
+offset_right = 263.52432
+offset_bottom = 288.96216
+scale = Vector2(0.4, 0.4)
+
+[node name="trashButton" type="TextureButton" parent="frontyard"]
+offset_left = -134.26007
+offset_top = 158.43047
+offset_right = -75.33516
+offset_bottom = 258.52368
+
+[node name="DialogueBox" type="ColorRect" parent="frontyard"]
+offset_left = -365.31226
+offset_top = -211.72739
+offset_right = 354.69647
+offset_bottom = -135.79756
+color = Color(0.29411766, 0.29411766, 0.29411766, 1)
+
+[node name="TextBox" type="Label" parent="frontyard"]
+offset_left = -355.32083
+offset_top = -200.77597
+offset_right = 249.16171
+offset_bottom = -161.35086
+scale = Vector2(0.8, 0.8)
+text = "Search for and click on clues to help you solve the murder and kidnapping."
+script = ExtResource("6_utpcy")
+
+[node name="InsideHouse" type="Button" parent="frontyard"]
+offset_left = -332.2156
+offset_top = -165.00134
+offset_right = -123.019714
+offset_bottom = -110.24424
+scale = Vector2(0.4, 0.4)
+text = "Search inside the house"
+
+[node name="Station" type="Button" parent="frontyard"]
+offset_left = -206.0736
+offset_top = -166.46152
+offset_right = 10.928116
+offset_bottom = -111.70444
+scale = Vector2(0.4, 0.4)
+text = "Go to the police station
+"

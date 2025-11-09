@@ -1,0 +1,61 @@
+[gd_scene load_steps=5 format=3 uid="uid://b450k8q602djt"]
+
+[ext_resource type="Texture2D" uid="uid://ch8bxryl8rmhm" path="res://table.png" id="1_88kja"]
+[ext_resource type="Texture2D" uid="uid://1l17u5ueds6b" path="res://office wall.png" id="1_gbyq6"]
+[ext_resource type="Texture2D" uid="uid://c30glscc1jas8" path="res://phone.png" id="2_it8n0"]
+[ext_resource type="Script" uid="uid://dvfn8e1qowxf2" path="res://Scenes/phone.gd" id="5_pbq55"]
+
+[node name="scene 1" type="CharacterBody2D"]
+position = Vector2(548, 407)
+
+[node name="wall" type="Sprite2D" parent="."]
+position = Vector2(1612.9996, -191.99997)
+scale = Vector2(9.358012, 7.929019)
+texture = ExtResource("1_gbyq6")
+
+[node name="table" type="Sprite2D" parent="."]
+position = Vector2(35, 128)
+scale = Vector2(3.4, 2.9)
+texture = ExtResource("1_88kja")
+
+[node name="phone" type="Sprite2D" parent="."]
+position = Vector2(-24.999998, -144.00002)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("2_it8n0")
+script = ExtResource("5_pbq55")
+
+[node name="dialogueBox" type="ColorRect" parent="phone"]
+visible = false
+offset_left = -1327.5
+offset_top = 584.99994
+offset_right = 1604.9995
+offset_bottom = 1182.5
+color = Color(0.29219002, 0.29219005, 0.29219002, 1)
+
+[node name="textBox" type="Label" parent="phone"]
+visible = false
+offset_left = -1252.4999
+offset_top = 627.49994
+offset_right = -552.4999
+offset_bottom = 676.49994
+scale = Vector2(4, 4)
+text = "There's been a kidnapping at 99 Shady Lane. Please come immediately. We will fill you in on everything we know when you arrive."
+autowrap_mode = 2
+
+[node name="optA" type="Button" parent="phone"]
+visible = false
+offset_left = -1249.9999
+offset_top = 854.99994
+offset_right = -1155.9999
+offset_bottom = 885.99994
+scale = Vector2(3, 3)
+text = "On my way"
+
+[node name="optB" type="Button" parent="phone"]
+visible = false
+offset_left = -847.49994
+offset_top = 854.99994
+offset_right = -710.49994
+offset_bottom = 885.99994
+scale = Vector2(3, 3)
+text = "I'll be there as soon as I complete my other work"
